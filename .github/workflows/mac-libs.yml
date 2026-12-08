@@ -113,11 +113,16 @@ jobs:
       - name: Swap in the Linux x86 download's SBF libraries
         run: |
           echo "stage=swap" > status
-          # the platform-tools folder cargo-build-sbf just used
+          # the platform-tools version this build used: the recipe's --tools-version,
+          # else cargo-build-sbf's default (its --version line names it)
           ls -la "$HOME/.cache/solana" || true
-          D=$(find "$HOME/.cache/solana" -mindepth 2 -maxdepth 2 -type d \( -name platform-tools -o -name sbf-tools -o -name bpf-tools \) -print0 | xargs -0 ls -dt | head -1 || true)
-          [ -n "$D" ] || { echo "no platform-tools folder under ~/.cache/solana"; exit 1; }
-          V=$(basename "$(dirname "$D")"); K=$(basename "$D")
+          V=$(grep -oE -- '--tools-version[= ]+v?[0-9.]+' <<< "${{ steps.plan.outputs.sbf_args }}" | grep -oE '[0-9][0-9.]*' | head -1 || true)
+          [ -n "$V" ] || V=$(grep -oE '(platform|sbf|bpf)-tools v[0-9.]+' cbs-version.txt | grep -oE '[0-9][0-9.]*' | head -1 || true)
+          [ -n "$V" ] || { echo "could not tell the platform-tools version"; exit 1; }
+          V="v$V"; D=""
+          for k in platform-tools sbf-tools bpf-tools; do [ -d "$HOME/.cache/solana/$V/$k" ] && { D="$HOME/.cache/solana/$V/$k"; break; }; done
+          [ -n "$D" ] || { echo "no toolchain folder for $V under ~/.cache/solana"; exit 1; }
+          K=$(basename "$D")
           echo "tools: $K $V at $D"
           echo "tools_kind=$K" > tools.txt; echo "tools_version=$V" >> tools.txt
           case "$K" in
