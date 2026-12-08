@@ -1,0 +1,48 @@
+[
+ {
+  "program": "ufdDLwyeFssBJ9TPnK13w6hZnybnEcWc2Xoqb6u8U8g",
+  "repo": "https://github.com/SquidFinder/ufd_oft_adapter_verification",
+  "commit": "9c62cc13a1e5fc5ba0671b24ba66ff5207317166",
+  "args": [
+   "--library-name",
+   "oft"
+  ],
+  "expect": "92de0f864bf6db46f52b662f62cc6b225f2a0810035486dd16b7aa83da36a842",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "GaNNuepzAvrWE4HB2vaQ5Z4G2LfhmL6tkmZXaG61gcNN",
+  "repo": "https://github.com/LayerZero-Labs/devtools",
+  "commit": "ed399e9e57e00848910628a2f89b958c11f63162",
+  "args": [
+   "--mount-path",
+   "examples/oft-solana",
+   "--library-name",
+   "oft",
+   "--",
+   "--config",
+   "env.OFT_ID='GaNNuepzAvrWE4HB2vaQ5Z4G2LfhmL6tkmZXaG61gcNN'"
+  ],
+  "expect": "6a856c5003730e6a59b4df5cb105833907e9b6a0165509c998f8dff22bb51da9",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "5yv9aXx1vjRoCH1Ubxi7RNQggv9NHXxZC7zwUKLG4jYi",
+  "repo": "https://github.com/loofta/loofta-vrf",
+  "commit": "ccf49f0",
+  "args": [
+   "--library-name",
+   "loofta_vrf",
+   "--cargo-build-sbf-args=\"--tools-version v1.54\""
+  ],
+  "expect": "3373010ba0c94104a7913814f1d9fc4b1a9430f75837fe52ed88ee41e729501e",
+  "clue": "mac",
+  "note": "control: deployed from a Mac; stock should match, matched should not"
+ }
+]

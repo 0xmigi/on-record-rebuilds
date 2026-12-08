@@ -1,0 +1,196 @@
+# Programs that already rebuild byte-for-byte on Linux from their on-chain
+# recipe, rebuilt on an Apple-silicon Mac twice:
+#   1. stock: the Mac platform-tools download as released
+#   2. matched: the same download with its prebuilt SBF Rust libraries
+#      (rust/lib/rustlib/<sbf targets>) replaced by the Linux x86 download's
+# Each build is compared with the hash the Linux rebuild matched (= the deployed
+# program at the time). Question: how many Linux-verified programs also rebuild
+# on a Mac once the SBF libraries are the same in every download
+# (anza-xyz/platform-tools#132), and how many still need the cargo fix
+# (rust-lang/cargo#8140)?
+name: mac-libs
+run-name: "Mac rebuild, stock vs matched SBF libraries: ${{ inputs.batch }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "JSON list under batches/ (max 256 entries)"
+        required: true
+        default: batches/mac-libs-smoke.json
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "matrix=$(jq -c . "${{ inputs.batch }}")" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: plan
+    name: ${{ matrix.program }} · ${{ matrix.commit }}
+    runs-on: macos-15
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      PROGRAM: ${{ matrix.program }}
+      EXPECT: ${{ matrix.expect }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: tools
+
+      - name: Fetch source ${{ matrix.repo }}@${{ matrix.commit }}
+        run: |
+          echo "stage=fetch" > status
+          git clone -q "${{ matrix.repo }}" src
+          git -C src checkout -q "${{ matrix.commit }}" 2>/dev/null || { git -C src fetch -q origin "${{ matrix.commit }}" && git -C src checkout -q FETCH_HEAD; }
+          git -C src log -1 --format='%H %s'
+
+      - name: Plan
+        id: plan
+        env:
+          ARGS: ${{ toJSON(matrix.args) }}
+        run: |
+          echo "stage=plan" > status
+          python3 tools/scripts/plan.py "$ARGS" src > plan.txt
+          # use the Solana release the Linux match was built with
+          if [ -n "${{ matrix.agave_tag }}" ]; then
+            grep -v -e '^agave_tag=' -e '^agave_repo=' -e '^skip=' plan.txt > p && mv p plan.txt
+            echo "agave_tag=${{ matrix.agave_tag }}" >> plan.txt
+            echo "agave_repo=${{ matrix.agave_repo }}" >> plan.txt
+          fi
+          cat plan.txt | tee -a "$GITHUB_OUTPUT"
+          if grep -q '^skip=' plan.txt; then echo "stage=skip" > status; exit 1; fi
+
+      - name: Install Solana ${{ steps.plan.outputs.agave_tag }}
+        run: |
+          echo "stage=install" > status
+          command -v wget >/dev/null || brew install wget >/dev/null 2>&1 || true
+          curl -sSfL --retry 3 "https://github.com/${{ steps.plan.outputs.agave_repo }}/releases/download/${{ steps.plan.outputs.agave_tag }}/solana-release-aarch64-apple-darwin.tar.bz2" | tar -xj -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/solana-release/bin" >> "$GITHUB_PATH"
+
+      - name: Build 1 — stock Mac platform-tools
+        run: |
+          echo "stage=build-stock" > status
+          cd "src/${{ steps.plan.outputs.mount }}"
+          cargo-build-sbf --version | tee "$GITHUB_WORKSPACE/cbs-version.txt"
+          LIB="${{ steps.plan.outputs.lib }}"
+          if [ -n "$LIB" ]; then
+            M=$(python3 "$GITHUB_WORKSPACE/tools/scripts/find-manifest.py" "$LIB")
+            echo "manifest: $M"; echo "$M" > "$GITHUB_WORKSPACE/manifest.txt"
+          fi
+          build() {
+            if [ -n "$LIB" ]; then
+              ( cd "$(dirname "$M")" && cargo-build-sbf ${{ steps.plan.outputs.sbf_args }} -- --locked --manifest-path "$PWD/$(basename "$M")" -v ${{ steps.plan.outputs.cargo_args }} )
+            else
+              cargo-build-sbf ${{ steps.plan.outputs.sbf_args }} -- --locked -v ${{ steps.plan.outputs.cargo_args }}
+            fi
+          }
+          declare -f build > "$GITHUB_WORKSPACE/build.fn"
+          echo "LIB='$LIB'; M='${M:-}'" >> "$GITHUB_WORKSPACE/build.fn"
+          build 2>&1 | tee "$GITHUB_WORKSPACE/build-stock.log"
+          test "${PIPESTATUS[0]}" = 0
+
+      - name: Hash 1
+        run: |
+          python3 tools/scripts/mac-libs-hash.py src "$EXPECT" > stock.txt; cat stock.txt
+          find src -path "*/target/deploy/*.so" -exec sh -c 'mkdir -p so/stock && cp "$1" so/stock/' _ {} \;
+
+      - name: Swap in the Linux x86 download's SBF libraries
+        run: |
+          echo "stage=swap" > status
+          # the platform-tools folder cargo-build-sbf just used
+          D=$(ls -dt "$HOME"/.cache/solana/*/{platform-tools,sbf-tools,bpf-tools} 2>/dev/null | head -1)
+          V=$(basename "$(dirname "$D")"); K=$(basename "$D")
+          echo "tools: $K $V at $D"
+          echo "tools_kind=$K" > tools.txt; echo "tools_version=$V" >> tools.txt
+          case "$K" in
+            platform-tools) URL="https://github.com/anza-xyz/platform-tools/releases/download/$V/platform-tools-linux-x86_64.tar.bz2" ;;
+            sbf-tools)      URL="https://github.com/solana-labs/sbf-tools/releases/download/$V/solana-sbf-tools-linux.tar.bz2" ;;
+            bpf-tools)      URL="https://github.com/solana-labs/bpf-tools/releases/download/$V/solana-bpf-tools-linux.tar.bz2" ;;
+          esac
+          mkdir linux && curl -sSfL --retry 3 "$URL" | tar -xj -C linux --include './rust/lib/rustlib/*' 2>/dev/null \
+            || curl -sSfL --retry 3 "$URL" | tar -xj -C linux --include 'rust/lib/rustlib/*'
+          n=0
+          for d in linux/rust/lib/rustlib/*/; do
+            t=$(basename "$d")
+            case "$t" in x86_64-*|src|etc) continue ;; esac
+            [ -d "$D/rust/lib/rustlib/$t" ] || { echo "Mac download has no $t; skipped"; continue; }
+            before=$(cd "$D/rust/lib/rustlib/$t" && find . -type f | sort | xargs shasum -a 256 | shasum -a 256 | cut -c1-12)
+            rm -rf "$D/rust/lib/rustlib/$t" && cp -R "$d" "$D/rust/lib/rustlib/$t"
+            after=$(cd "$D/rust/lib/rustlib/$t" && find . -type f | sort | xargs shasum -a 256 | shasum -a 256 | cut -c1-12)
+            echo "swapped $t: $before -> $after"; n=$((n+1))
+          done
+          echo "swapped_dirs=$n" >> tools.txt
+          test "$n" -gt 0
+          find src -type d -name target -prune -exec rm -rf {} +
+
+      - name: Build 2 — Mac platform-tools with the Linux SBF libraries
+        run: |
+          echo "stage=build-matched" > status
+          cd "src/${{ steps.plan.outputs.mount }}"
+          source "$GITHUB_WORKSPACE/build.fn"
+          build 2>&1 | tee "$GITHUB_WORKSPACE/build-matched.log"
+          test "${PIPESTATUS[0]}" = 0
+
+      - name: Hash 2
+        run: |
+          python3 tools/scripts/mac-libs-hash.py src "$EXPECT" > matched.txt; cat matched.txt
+          find src -path "*/target/deploy/*.so" -exec sh -c 'mkdir -p so/matched && cp "$1" so/matched/' _ {} \;
+          echo "stage=done" > status
+
+      - name: Record result
+        if: always()
+        run: |
+          python3 - <<'EOF'
+          import json, os, re
+          def kv(p):
+              return dict(l.strip().split("=", 1) for l in open(p) if "=" in l) if os.path.exists(p) else {}
+          plan, tools = kv("plan.txt"), kv("tools.txt")
+          stage = open("status").read().strip().split("=", 1)[1] if os.path.exists("status") else "fetch"
+          def res(p):
+              return open(p).read().split()[0] if os.path.exists(p) else None
+          log = open("build-stock.log", errors="replace").read() if os.path.exists("build-stock.log") else ""
+          # framework and host units, read off the source and the build
+          lock = ""
+          for root, _, files in os.walk("src"):
+              if "Cargo.lock" in files and "/target" not in root:
+                  lock += open(os.path.join(root, "Cargo.lock"), errors="replace").read()
+          al = re.search(r'name = "anchor-lang"\nversion = "([^"]+)"', lock)
+          pino = re.search(r'name = "pinocchio"\nversion = "([^"]+)"', lock)
+          fw = "anchor" if al else ("pinocchio" if pino else ("native" if lock else "?"))
+          out = {
+              "program": os.environ["PROGRAM"], "commit": "${{ matrix.commit }}", "repo": "${{ matrix.repo }}",
+              "expect": os.environ["EXPECT"], "stage": stage,
+              "stock": res("stock.txt"), "matched": res("matched.txt"),
+              "framework_source": fw, "anchor_lang": al.group(1) if al else None, "pinocchio": pino.group(1) if pino else None,
+              "proc_macros": len(re.findall(r"--crate-type proc-macro", log)),
+              "build_scripts": len(re.findall(r"--crate-name build_script_build", log)),
+              "framework_onrecord": "${{ matrix.framework }}",
+              "cbs": open("cbs-version.txt").read().strip() if os.path.exists("cbs-version.txt") else None,
+              **{k: plan.get(k) for k in ("agave_tag", "version", "lib")}, **tools,
+          }
+          json.dump(out, open("result.json", "w"))
+          print(json.dumps(out, indent=1))
+          EOF
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-${{ strategy.job-index }}-${{ matrix.program }}
+          path: |
+            result.json
+            so/
