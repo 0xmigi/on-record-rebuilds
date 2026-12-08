@@ -39,6 +39,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
+      max-parallel: 5
       matrix:
         include: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
@@ -113,7 +114,9 @@ jobs:
         run: |
           echo "stage=swap" > status
           # the platform-tools folder cargo-build-sbf just used
-          D=$(ls -dt "$HOME"/.cache/solana/*/{platform-tools,sbf-tools,bpf-tools} 2>/dev/null | head -1)
+          ls -la "$HOME/.cache/solana" || true
+          D=$(find "$HOME/.cache/solana" -mindepth 2 -maxdepth 2 -type d \( -name platform-tools -o -name sbf-tools -o -name bpf-tools \) -print0 | xargs -0 ls -dt | head -1 || true)
+          [ -n "$D" ] || { echo "no platform-tools folder under ~/.cache/solana"; exit 1; }
           V=$(basename "$(dirname "$D")"); K=$(basename "$D")
           echo "tools: $K $V at $D"
           echo "tools_kind=$K" > tools.txt; echo "tools_version=$V" >> tools.txt
