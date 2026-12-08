@@ -1,0 +1,1703 @@
+[
+ {
+  "program": "MoonVaGCF4pua7uo8fvmPq14UQ1uCBZZ6HKWkTVGfmz",
+  "repo": "https://github.com/moonvalve/token-vesting",
+  "commit": "7b5a4e6c574b613227d3c10089d5a5824a63235c",
+  "args": [
+   "--library-name",
+   "token_vesting",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "e55fc2a26dfdb59b25652141616dac06f789d03d8353459dc5b127952553cc88",
+  "clue": "unknown",
+  "agave_tag": "v3.1.10",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "2PJFAtPsVzgLrmvj2Hwx7x1DuUXSjgW44qSR35MZshaD",
+  "repo": "https://github.com/open-covenant/covenant",
+  "commit": "0afaf437e34f6f20d52835eb1927b4844b59768e",
+  "args": [
+   "--mount-path",
+   "agent-os",
+   "--library-name",
+   "covenant_oracle_program",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.14"
+  ],
+  "expect": "67a0073b59ae2fae66b0a466bb9b85c913b55f0c4d208393b22d7645ca1759a6",
+  "clue": "linux",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "qtr9vj7SZLPGvpJmf3rQTzTQhcekXLeEnZnNE87Mzwu",
+  "repo": "https://github.com/wormholelabs-xyz/example-messaging-executor",
+  "commit": "55f9427455edf8aaf293c95da695c1b2ed63b69d",
+  "args": [
+   "--mount-path",
+   "svm/pinocchio",
+   "--library-name",
+   "executor_quoter",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:f1f443a3b80fb688194849fbab66264eae7195ed85a7fe4b819cfa7f76f72d15",
+   "--",
+   "--config",
+   "env.QUOTER_UPDATER_PUBKEY=\"Eh6sjN3ESmUQ2RfpndAri2s1kkgjoSTgLvA4AgBUrHAG\"",
+   "--config",
+   "env.QUOTER_PAYEE_PUBKEY=\"HpGb3q9cpDmWP2HaFWM8uFGR96sGEUY5e2jDb4Kh6DPA\""
+  ],
+  "expect": "025f323d2c97ac8956376e175895e9f9d290b6e22287b51f69ff8578bae17eff",
+  "clue": "unknown",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938267245"
+ },
+ {
+  "program": "6aYP8MQt44Zn91McAT7BU4gfoFoGxZ8H1jdNJuFVnS9R",
+  "repo": "https://github.com/ParisMind/blocfone-market-program",
+  "commit": "683c89866ce2aeec2bef43c2cdab467e79fe89a2",
+  "args": [
+   "--library-name",
+   "blocfone_market",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.1.1"
+  ],
+  "expect": "a341f80a920b27e7f7d353aa7c762d9b55e2d57183fa579bc9048590808cabc0",
+  "clue": "linux",
+  "agave_tag": "v4.1.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "LStwN2E5Uw6MCtuxHRLhy8RY9hxqW2XRpLzettb696y",
+  "repo": "https://github.com/regolith-labs/ore-lst",
+  "commit": "e913f8c7272c5fe12bc9828ae58aa372a5eb69e3",
+  "args": [
+   "--library-name",
+   "ore_lst",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.43"
+  ],
+  "expect": "c4829485fa6a2f0f460dc09154d021be5fdf6126f91aee0e13334df79e0c1504",
+  "how": "B v1.43",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938313512"
+ },
+ {
+  "program": "PoWQ79wY7LXrKaU8vZBoFb4JgSytENSdpAQAPJaZiSh",
+  "repo": "https://github.com/Hashishdotfun/PoW-Programs",
+  "commit": "aecb890",
+  "args": [
+   "--library-name",
+   "pow_protocol",
+   "--",
+   "--no-default-features"
+  ],
+  "expect": "6b841ae963a664af6f069e0110a25c35e70baf3131e230d78906a7be784bc392",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "1jcBymHxBjniZDhNPy51Vgm5Nz7pLUdxa9UBHc4TavC",
+  "repo": "https://github.com/BordrlessDex/bordrless-programs",
+  "commit": "99b5ed61804d3dd783ce124f6c7580941c411bd8",
+  "args": [
+   "--library-name",
+   "bordrless_launch",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.3.0",
+   "--arch",
+   "v3"
+  ],
+  "expect": "ec65021648896627fcf7c0440bad844e33f1e77478f806f1ff6087f60c24083f",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "nprx42sXf5rpVnwBWEdRg1d8tuCWsTuVLys1pRWwE6p",
+  "repo": "https://github.com/helium/modular-governance",
+  "commit": "fba8b78ccb0a1fffca03a78aa57d1f439e291d94",
+  "args": [
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:1.16.13",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.43"
+  ],
+  "expect": "f632a2a8d129ca5f4b4fcfe1fc9b78097919c34dac72f0c29d364a2536e4788c",
+  "how": "B v1.43",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938313512"
+ },
+ {
+  "program": "Moook87DzJ25dELx3LXJ3dnu5a4ERVFwKo1PWWF4p7Y",
+  "repo": "https://github.com/cowprotocol/solana-programs",
+  "commit": "a7ce276e9376eba75611adf9180b1ebbb390ea0d",
+  "args": [
+   "--library-name",
+   "cow_settlement"
+  ],
+  "expect": "9c4477e7117520547ab3a1e910d3e9a5481cb6e771fa4cb5993b0e059903ff16",
+  "clue": "unknown",
+  "agave_tag": "v4.0.3",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "EcoHgBEV6nVQttvDZF6y3k6t481GLHaigae5KXo4JUY9",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "3bace91f32a3e1c0dfb715992ac0ce8165bed67b",
+  "args": [
+   "--library-name",
+   "hyper_prover",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.3.8",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "8738ba5c906c17ca5efa427e8ccfb6ef7d2e756982560a2b6efca79115509849",
+  "clue": "linux",
+  "agave_tag": "v2.3.8",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "Ccip842gzYHhvdDkSyi2YVCoAWPbYJoApMFzSxQroE9C",
+  "repo": "https://github.com/smartcontractkit/chainlink-ccip",
+  "commit": "9546a59bd0a3cee4ddc8ae4042da533e62225b78",
+  "args": [
+   "--mount-path",
+   "chains/solana/contracts",
+   "--library-name",
+   "ccip_router"
+  ],
+  "expect": "5df2380944e2b037326bc9b2fce1f6b796391bbbb1bd6ed82d74c200bb1ad590",
+  "clue": "linux",
+  "agave_tag": "v1.17.25",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "9EMWVqoVNW9armPPwiY7DtW7kgQ14LTgk8F3mCkMZ11C",
+  "repo": "https://github.com/feekit/contract",
+  "commit": "9519e114b81d511f59876f431b103028ab2925cb",
+  "args": [
+   "--library-name",
+   "feekit"
+  ],
+  "expect": "616109f30c77fa393269962627dbe4e74ce24f14858733725de0d8b4f8fdd7fd",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "966JxiTW4eagG3jhk4iuJenn4dN2jopkjSHCyT9WGs7T",
+  "repo": "https://github.com/Keyring-Network/keyring-smart-contracts-solana",
+  "commit": "dcc79fba3b26658bedb6bb9dc38b8212ee5ee755",
+  "args": [
+   "--library-name",
+   "keyring_network"
+  ],
+  "expect": "d896c7cd1762fb56db2aa3919fae88e6e8c19f9814ea9c9b09f1fd71821575f7",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "EDY4bp4fXWkAJpJhXUMZLL7fjpDhpKZQFPpygzsTMzro",
+  "repo": "https://github.com/LongosBongos/DMD-Allocatetd",
+  "commit": "77e35bc4ccf32e9014cfb72c951c2ab008536c50",
+  "args": [
+   "--library-name",
+   "dmd_anchor"
+  ],
+  "expect": "30068ed51330a15c696b92a5ad08b9f655646b98d46687d75e40e5a98277a2a6",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "MooNyh4CBUYEKyXVnjGYQ8mEiJDpGvJMdvrZx1iGeHV",
+  "repo": "https://github.com/metaDAOproject/programs",
+  "commit": "8e4fa021d1bb91bc8ac4e1fbc97f9ebbec168ca8",
+  "args": [
+   "--library-name",
+   "launchpad",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:1.17.34",
+   "--cargo-build-sbf-args=--tools-version v1.37",
+   "--",
+   "--features",
+   "production"
+  ],
+  "expect": "ff3ff6b6c34d1382ec6b39dc043bf92841ddc400cccba018c7372629c3b2fd6d",
+  "how": "B v1.37",
+  "agave_tag": "v1.17.34",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "NovanpiewpH4zvYgtzAQN2zWQ94KcKWrHCTswWdZ1Y1",
+  "repo": "https://github.com/corium-solana/corium-launch",
+  "commit": "969f9e1dc9517b95a26d778a1953e811724fbcd6",
+  "args": [
+   "--mount-path",
+   "onchain",
+   "--library-name",
+   "corium_launch",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.0.3",
+   "--arch",
+   "v3"
+  ],
+  "expect": "6c652a7eed94fe090789a119bf458c0d0a8a4c7177571087c9f78f30465151b2",
+  "clue": "linux",
+  "agave_tag": "v4.0.3",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "Ecoog459avhoPbVoNnh8616uSHixCQdPPtedqNXohLLK",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "cb7476cc7635db9a3efefe1c9f9ca6800ec75733",
+  "args": [
+   "--library-name",
+   "local_prover",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "39ce6dbe5075ca5b6d26fd8b3c87876cb5135432b76ed62830a4fa5945fc75e4",
+  "clue": "linux",
+  "agave_tag": "v2.2.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "BnwCWeH8zjtwNUbCaFPpku4AwRvb28xaaC9F8px7WMEu",
+  "repo": "https://github.com/gph-tech/binary-anchor",
+  "commit": "a158acc1ddd75220d5d6a9f30d0e0a60e730b8c9",
+  "args": [
+   "--library-name",
+   "fg_binary_prediction"
+  ],
+  "expect": "5020b963a732e91203cc4fedf2cb0f9167cee14674d5b2ae2586a1903b8d769a",
+  "clue": "linux",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825759757"
+ },
+ {
+  "program": "EcocrTAHg8yRSZp8Rgm8Xz8ac9J4JQnx5dKp44pnppyz",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "4fba2d395f795cb046a0c55792fc54f4f6a4fda4",
+  "args": [
+   "--library-name",
+   "layerzero_prover",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:0b4e3716fad9ca4b4aac3e3f977f43aad93a18c22296c0c0f44fc22e644bdd68",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.14",
+   "--cargo-build-sbf-args=--tools-version v1.52",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "50ba4660711af4453fe89b4faf2d1fa1319c7cde9ec482660ea105c4389cd319",
+  "how": "B v1.52",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938295870"
+ },
+ {
+  "program": "9Gv5FLbNg4iKEDK9dM7twBrCjc65KEMpthG3SoYq53Aa",
+  "repo": "https://github.com/newyugvr/alphabros-SolanaProgram",
+  "commit": "24b567afd0ba7ecb181dc50014290545395dc61c",
+  "args": [
+   "--library-name",
+   "alphabros_router",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:12fd4c0a0790f0fc41ef74b0cdb6bccc167ba6137eb1adb749bac649481c86bd"
+  ],
+  "expect": "d9143d027a06809dedfefcdefb87a392d082c8e00070af78fad662ab2927b8e2",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "41FGToCmdaWa1dgZLKFAjvmx6e6AjVTX7SVRibvsMGVB",
+  "repo": "https://github.com/smartcontractkit/chainlink-ccip",
+  "commit": "9546a59bd0a3cee4ddc8ae4042da533e62225b78",
+  "args": [
+   "--mount-path",
+   "chains/solana/contracts",
+   "--library-name",
+   "burnmint_token_pool"
+  ],
+  "expect": "23f702a7849fa9366f95ce96ab058460bcafae786aae8891524a2e124c7c9231",
+  "clue": "linux",
+  "agave_tag": "v1.17.25",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "CHNLxYvVA28MJP9PrFuDXccuoGXAx7jBacfLEkahyGsX",
+  "repo": "https://github.com/solana-foundation/payment-channels",
+  "commit": "0c07d5751c8972abf6a219570a3f39a72f46f879",
+  "args": [
+   "--library-name",
+   "payment_channels",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.13",
+   "--cargo-build-sbf-args=\"--no-default-features --features mainnet-beta\""
+  ],
+  "expect": "afe23e2373acb36fa7317b7044beb07d785c2dacd5e0a494586cbabaa67485f2",
+  "clue": "linux",
+  "agave_tag": "v3.1.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "MTA14NBri1ojys9tnxYuRKHTtVNAssT9bHo5Lt21vDa",
+  "repo": "https://github.com/midas-apps/contracts-solana",
+  "commit": "07ff12bbdb4e695eb56e83714ea7ee37e6cb428c",
+  "args": [
+   "--library-name",
+   "token_authority"
+  ],
+  "expect": "cb645ba777aec284d9af281000e5aa09fbcbb7f03586fd2ccbe2d9b2d93b3b83",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "9QRjXNEfR9ABnFunKbE2AWYUR2siRVhzosTDn8RmkAQV",
+  "repo": "https://github.com/zakitmobad-cloud/SonamiLayer2.git",
+  "commit": "d6a55c9fa45156b2cd985f5a9ca7e042c999dc5b",
+  "args": [
+   "--library-name",
+   "again4"
+  ],
+  "expect": "6b1b4e4710f6aa91ae98fb1e6995c44489ea73c47046210cf12b76cf4a8fb0c3",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "B96dV3Luxzo6SokJx3xt8i5y8Mb7HRR6Eec8hCjJDT69",
+  "repo": "https://github.com/mayan-finance/spl-utils",
+  "commit": "1af568b9b799cefba6c7b2616b1c6cafbc2ec44a",
+  "args": [
+   "--library-name",
+   "spl_utils"
+  ],
+  "expect": "30392e958515f53fdac51a139456052936c9a74aaebd8a1645efd71fbfec7a88",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "ci8d4uxy3f37gNQwsZV4MRYZwHp66WdFyi4x1BMbjof",
+  "repo": "https://github.com/Woody4618/native-solana-github-action-example",
+  "commit": "39913b739a62479d843014a21eaaaddab7f9bf67",
+  "args": [
+   "--library-name",
+   "hello_world"
+  ],
+  "expect": "5bf8875a4cb7671a644888fcbaf24a7ad7f7bddd86878c0ad934387fb13858d9",
+  "how": "ottersec recipe",
+  "agave_tag": "v2.0.17",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "FhGABn7RcdhGc4CrNx4ohDdAsFUFiHz48y4QDMfxe2UF",
+  "repo": "https://github.com/stonksauce/stonksauce-contracts",
+  "commit": "5a821d738368ed3290b1103914799bee04c1d841",
+  "args": [
+   "--library-name",
+   "stonksauce",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.1.0",
+   "--arch",
+   "v3"
+  ],
+  "expect": "16ef4ac1a68a66b99c4453389d68e84f8205e73dbb5ba5d07d2a8bd77dfdd23e",
+  "clue": "linux",
+  "agave_tag": "v4.1.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "BGJQtQSPxa2nR9BodnjYb3Pbgft7nX5heQk3dr3uaFUB",
+  "repo": "https://github.com/LayerZero-Labs/devtools",
+  "commit": "fea73e2dd0806abaa785e6e548ce7879863fbc2f",
+  "args": [
+   "--mount-path",
+   "examples/oft-solana",
+   "--library-name",
+   "oft",
+   "--",
+   "--config",
+   "env.OFT_ID='BGJQtQSPxa2nR9BodnjYb3Pbgft7nX5heQk3dr3uaFUB'"
+  ],
+  "expect": "a97ff79f72c8e96771b5eab72a0ff9ddbd0243f95ecf72a9ea18c36e2390d31f",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "5cojoUStG7WFhHJiSncCUEwTqDuhDLKu4a9BqTbF8jzG",
+  "repo": "https://github.com/BordrlessDex/bordrless-programs",
+  "commit": "f1aef0566d7627390c110c1145bc191d6d6a7a3b",
+  "args": [
+   "--library-name",
+   "hook_vault",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.3.0",
+   "--arch",
+   "v3"
+  ],
+  "expect": "e5097780ead4976105a758de84404ee16b7ac04bcc8b210aca8a5f611cbcf7a0",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "EBtR3iq42WRcqy6kGkMUTYo33etutkjMjS1VTrA8ZL4m",
+  "repo": "https://github.com/LayerZero-Labs/devtools",
+  "commit": "c6144b126b81cf879a5740d943fc7e8a2bd57031",
+  "args": [
+   "--mount-path",
+   "examples/oft-solana",
+   "--workspace-path",
+   "examples/oft-solana",
+   "--library-name",
+   "oft",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.0",
+   "--",
+   "--config",
+   "env.OFT_ID='EBtR3iq42WRcqy6kGkMUTYo33etutkjMjS1VTrA8ZL4m'"
+  ],
+  "expect": "ad616930ed1e515d4e08370cd51066de72ee9be10ff569482be3d984edeb10d0",
+  "clue": "linux",
+  "agave_tag": "v2.1.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "omnixgS8fnqHfCcTGKWj6JtKjzpJZ1Y5y9pyFkQDkYE",
+  "repo": "https://github.com/omnipair/omnipair-rs",
+  "commit": "32a6d1691ed8fad156f1014b21661bdd07b6a193",
+  "args": [
+   "--library-name",
+   "omnipair",
+   "--base-image",
+   "solanafoundation/anchor:v0.31.1",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.43",
+   "--",
+   "--features",
+   "production",
+   "--config",
+   "env.GIT_REV=\"32a6d1691ed8fad156f1014b21661bdd07b6a193\"",
+   "--config",
+   "env.GIT_RELEASE=\"v0.10.5\""
+  ],
+  "expect": "ee648e3900b83dc220ee296ef97095ad6529fa42d56acfbc1c16f4d3affdef65",
+  "clue": "linux",
+  "how": "A v1.43",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938267245"
+ },
+ {
+  "program": "tbr7Qje6qBzPwfM52csL5KFi8ps5c5vDyiVVBLYVdRf",
+  "repo": "https://github.com/wormholelabs-xyz/example-permissionless-token-bridge-executor-shim",
+  "commit": "cdb6332f7a4507ecee448e392cd70abc335a203b",
+  "args": [
+   "--mount-path",
+   "svm",
+   "--library-name",
+   "token_bridge_relayer",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:5eed6e8fdfd4681bf458d11e35f13cb6586fb42a03c8c9f14a002614a5026942"
+  ],
+  "expect": "a6cd7de4014cb6e6580af986be5644fbff5538d14027abd5021e6459a7c4868a",
+  "clue": "linux",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825753948"
+ },
+ {
+  "program": "qtrrRdaps9XAeQK6zmyBkab8XP1qfK9Fd73eD1DLDL5",
+  "repo": "https://github.com/wormholelabs-xyz/example-messaging-executor",
+  "commit": "55f9427455edf8aaf293c95da695c1b2ed63b69d",
+  "args": [
+   "--mount-path",
+   "svm/pinocchio",
+   "--library-name",
+   "executor_quoter_router",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:f1f443a3b80fb688194849fbab66264eae7195ed85a7fe4b819cfa7f76f72d15",
+   "--",
+   "--config",
+   "env.ROUTER_CHAIN_ID=\"1\"",
+   "--config",
+   "env.ROUTER_EXECUTOR_PROGRAM_ID=\"execXUrAsMnqMmTHj5m7N1YQgsDz3cwGLYCYyuDRciV\""
+  ],
+  "expect": "de1f020d89a77781ea1c0a2667a10dec340f62b92c50a34f664fe708d5b81fe3",
+  "clue": "linux",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938267245"
+ },
+ {
+  "program": "EcoHDiDaKXryeHsvRwoJNPEeS56uhmPDd9ksuPyF68ky",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "5aa308c6386edc1e92413c30b35958023a003215",
+  "args": [
+   "--library-name",
+   "hyper_prover",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "bf06ec82a15df294c42ea166b5fcb6b840958ac9e5d06cefd53e1839852377d9",
+  "clue": "linux",
+  "agave_tag": "v2.2.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "HaQe51FWtnmaEcuYEfPA7MRCXKrtqptat4oJdJ8zV5Be",
+  "repo": "https://github.com/across-protocol/contracts",
+  "commit": "d2562c78353f18b780b32bf090644079cb7392b1",
+  "args": [
+   "--library-name",
+   "multicall_handler",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.2.1"
+  ],
+  "expect": "17daa5493be55dc8a475a035811daf9fc83e510a17d209987f7969f93fdef30f",
+  "clue": "linux",
+  "agave_tag": "v2.2.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "orgdXvHVLkWgBYerptASkAwkZAE563CJUu717dMNx5f",
+  "repo": "https://github.com/helium/modular-governance",
+  "commit": "fba8b78ccb0a1fffca03a78aa57d1f439e291d94",
+  "args": [
+   "--library-name",
+   "organization",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:1.16.13",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.43"
+  ],
+  "expect": "19b47ec36b69cbe88baada9bfc57804856b2face7f3f5ac51b6ebe689a70ee84",
+  "how": "B v1.43",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938321977"
+ },
+ {
+  "program": "MPL4o4wMzndgh8T1NVDxELQCj5UQfYTYEkabX3wNKtb",
+  "repo": "https://github.com/metaplex-foundation/mpl-hybrid.git",
+  "commit": "aacf1a53c8a43bf395db7b562c02cf016ce604c5",
+  "args": [
+   "--mount-path",
+   ".",
+   "--library-name",
+   "mpl_hybrid",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:ec2e20e1f80607150a71e4c72adfe64be24347ed0b4fb741c32b34eaf7549a25",
+   "--",
+   "--package",
+   "mpl-hybrid-program"
+  ],
+  "expect": "ac89fed00d773ef41c8e6e6e8ea1e00be3c5e96035c83df01d73f0433a5f64ae",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "LongtNv8Jfv4EBVwRfoU67iaT9vcD2Sk1FF3XYi2zSt",
+  "repo": "https://github.com/uplongfun/uplong-vault",
+  "commit": "d993e67",
+  "args": [
+   "--library-name",
+   "uplong_vault",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.3.0",
+   "--arch",
+   "v3"
+  ],
+  "expect": "4c6c0a08ec0f2a5776e785bb6ed572ad828b907863c28254279bdab248080f17",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "8zPmKwY3Wv9yVoP6xZnzkAUJX5BeqM7aVMDZio4PBDyb",
+  "repo": "https://github.com/LayerZero-Labs/devtools",
+  "commit": "62efaf03fc3916312d7f7279f78ed6fdf2aa6c44",
+  "args": [
+   "--mount-path",
+   "examples/oft-solana",
+   "--library-name",
+   "oft",
+   "--",
+   "--config",
+   "env.OFT_ID='8zPmKwY3Wv9yVoP6xZnzkAUJX5BeqM7aVMDZio4PBDyb'"
+  ],
+  "expect": "58f63c963e53c2c37972332f9adf9828134a35d68219844d7636f66642a47048",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "E22mM2hSBAb786m9c9mfdgCopdHVaXqeGF8fuNC7rgFJ",
+  "repo": "https://github.com/DimitraAgTech/solana-programs",
+  "commit": "0006604fb27c82dbcfd70170d32b0566d694c087",
+  "args": [
+   "--library-name",
+   "dimitra_deforestation_protocol_log_memo",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.2.9"
+  ],
+  "expect": "39fd664a199dd3642ffcc1146d28ce0b873844b576e3af170676e961511035f4",
+  "how": "ottersec recipe",
+  "agave_tag": "v2.2.9",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "EcoLE4mTBSCZ4BwyxfBrCvX8tBRAXEyd1UfurM1CKDdV",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "3bace91f32a3e1c0dfb715992ac0ce8165bed67b",
+  "args": [
+   "--library-name",
+   "local_prover",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.3.8",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "bc275cee4120d41e678e0c22bcc79448dced270cd2c0c07b91186b2c628d9b65",
+  "clue": "linux",
+  "agave_tag": "v2.3.8",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "4kCE2755q2W1XbGahQrw4ZS2guHBnajFq7UdJc7sjTdW",
+  "repo": "https://github.com/MoreThanBlocks/contracts-solana",
+  "commit": "7831311b14b5de04828994c4ab349b3a33c492e5",
+  "args": [
+   "--library-name",
+   "morethanblocks"
+  ],
+  "expect": "888112464d72aa26b7ad8962d9b91c60f8c26eb2fd535fb138e26e9706794932",
+  "clue": "linux",
+  "agave_tag": "v4.0.2",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "btc2WHkrjoZU9xzFJupDCmMaUTRHyYTzJE25LvEi9Ls",
+  "repo": "https://github.com/atomiqlabs/atomiq-contracts-solana",
+  "commit": "fa3f14606014f467ee231b2588fd2829c275ce42",
+  "args": [
+   "--mount-path",
+   "btcrelay",
+   "--library-name",
+   "btc_relay"
+  ],
+  "expect": "b05c5ae66e8351d51cb56079e205e23a32b4103abec948c5444f842ce858f299",
+  "clue": "linux",
+  "agave_tag": "v1.16.24",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "68sWENgU5D4HCSjCSxnAtvP5kr87TJmC8VuWbQqMP3yx",
+  "repo": "https://github.com/d3labs-io/hyperlane-monorepo",
+  "commit": "a22379622297ad8baba7a6305442d079e8cd9fda",
+  "args": [
+   "--mount-path",
+   "rust/sealevel",
+   "--library-name",
+   "hyperlane_sealevel_igp",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.14"
+  ],
+  "expect": "1b049dd4a1a41779fbabdd36114fc577b043f1a8ba19f0cf792864ef21f91427",
+  "clue": "linux",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "gr8tqq2ripsM6N46gLWpSDXtdrH6J9jaXoyya1ELC9t",
+  "repo": "https://github.com/metaDAOproject/token-migrator",
+  "commit": "6b736cf65eb2296faf1f0af9bce0976715a6ba58",
+  "args": [
+   "--library-name",
+   "token_migrator",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.47",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "32519bcaafee0c8146846a96c6f430812fe826a0c9f0a1e44674f49f8682342e",
+  "how": "B v1.47",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938276428"
+ },
+ {
+  "program": "5d9Z6bsfZg8THSus5mtfpr5cF9eNQKqaPZWkUHMjgk6u",
+  "repo": "https://github.com/polymerdao/solana-prover-contracts",
+  "commit": "v1.0.3",
+  "args": [
+   "--library-name",
+   "mars"
+  ],
+  "expect": "4ae3759e01a5078d82bc8abf05df80c323bcd393eeeaeb7e3af7bcbcf9131a18",
+  "clue": "linux",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825753948"
+ },
+ {
+  "program": "FUTARELBfJfQ8RDGhg1wdhddq1odMAJUePHFuBYfUxKq",
+  "repo": "https://github.com/metaDAOproject/programs",
+  "commit": "e263bbf877e7772b200f1cece056d4f26abc64c3",
+  "args": [
+   "--library-name",
+   "futarchy",
+   "--",
+   "--features",
+   "production"
+  ],
+  "expect": "482c0a4ecc025165e8edfab545c5546d44205700c7712a4e7d5ba8ce0af9eaba",
+  "how": "ottersec recipe",
+  "agave_tag": "v1.17.34",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "QvorCTciEhpzwCVUCcLcbGFp15rpwFSsdQzHkgGBGHA",
+  "repo": "https://github.com/LayerZero-Labs/LayerZero-v2",
+  "commit": "88428755be6caa71cb1d2926141d73c8989296b5",
+  "args": [
+   "--mount-path",
+   "packages/layerzero-v2/solana/programs",
+   "--library-name",
+   "dvn",
+   "--",
+   "--config",
+   "env.DVN_ID='QvorCTciEhpzwCVUCcLcbGFp15rpwFSsdQzHkgGBGHA'"
+  ],
+  "expect": "b91f34a71b548628fcd746b5fd33ffa86829578ada7027e592f307d3e813d251",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "A1TH3GZoz6QV4wPECMH2r3tnV3wEWvEtwZwGnfP3U6RX",
+  "repo": "https://github.com/Vermont-Secure-Computing/truth-net",
+  "commit": "32404871916a8e83a1f96ff2e435a2b574b0f997",
+  "args": [
+   "--library-name",
+   "truth_project"
+  ],
+  "expect": "7fa68b84cbbca8e7e6c6d26cdc6e361857564caff1d27bf2785c2c6978ee4080",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "CMAGAKJ67e9hRZgfC5SFTbZH8MgEmtqazKXjmkaJjWTJ",
+  "repo": "https://github.com/metaplex-foundation/mpl-core-candy-machine.git",
+  "commit": "ea3620b7436004f62e1e7bc3d69147f4feef2ae0",
+  "args": [
+   "--mount-path",
+   ".",
+   "--library-name",
+   "mpl_core_candy_guard",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:d72ae60cb3890bcf444ab9f626e6db380235a2c0ef1e8aee1bc530fe3633c4be",
+   "--",
+   "--package",
+   "mpl-core-candy-guard"
+  ],
+  "expect": "a5fdf0c8f7b54d3e43871eba4651ecca55ba75d64ad48d7b65ac2061ef82f794",
+  "clue": "linux",
+  "agave_tag": "v1.18.21",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "EjKyCEqT3GkDP6PJajYqjrsWQNosfYFWZE2US2rWp7bR",
+  "repo": "https://github.com/forgacst/solana-trading-vault",
+  "commit": "53a0b08f4e4b333ccc6b5a4cc8b892586d9e2888",
+  "args": [
+   "--library-name",
+   "solana_trading_vault"
+  ],
+  "expect": "6e942a325183db35f1c796f068f4636b331627ec05b801cc991f2f6d67a3ee15",
+  "clue": "linux",
+  "agave_tag": "v1.16.24",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "MzkicG4ev5reLESn2RZvPVufghwgwQhRqvhNqVr8oNb",
+  "repo": "https://github.com/sig-0/mozaikpay-solana",
+  "commit": "a9de509a77d127bf42a1814b0ad44959360677d3",
+  "args": [
+   "--library-name",
+   "mozaik_cctp_forwarder",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:2e0b78f44ee76612e9260c7c988570c5e14de6fbd93e0ab07115ec7054473b4f",
+   "--arch",
+   "v3",
+   "--cargo-build-sbf-args=\"--tools-version=v1.54\""
+  ],
+  "expect": "83aab87370aa2cbe9abd194cca09cf95f41f33daee7146ba902f85b335a34cef",
+  "clue": "linux",
+  "agave_tag": "v4.1.2",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "7BQ6FQomidBkd5z7fQfwr9Zt87oahMvMV5dFnw6Dz7nb",
+  "repo": "https://github.com/NoisedLabs/noised",
+  "commit": "e673175979e0cfbdc6979dc9cd98f7fd2a3444d9",
+  "args": [
+   "--library-name",
+   "noised_vault",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:12fd4c0a0790f0fc41ef74b0cdb6bccc167ba6137eb1adb749bac649481c86bd",
+   "--arch",
+   "v3"
+  ],
+  "expect": "ee46c829c714d90f167281f428de0f506d06bd2e7866bf7890e9c76f6b3a095c",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "Eco2T1QjEwvagVe7XTWmZyi5PKbfXroeDnZAi9x8vCcC",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "4fba2d395f795cb046a0c55792fc54f4f6a4fda4",
+  "args": [
+   "--library-name",
+   "proof_helper",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:0b4e3716fad9ca4b4aac3e3f977f43aad93a18c22296c0c0f44fc22e644bdd68",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "526c138c0884c49143ec3b66d335ac26f43373f355f3c07d3c08b20c5a601f22",
+  "clue": "linux",
+  "agave_tag": "v4.0.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "FgRe73gAkZPhxpiCFHMYMfLR4dabDaB1FDVFazVTcCtv",
+  "repo": "https://github.com/blockminelabs/blockmine-core",
+  "commit": "bbc3a1f4cec1bda7d9d95787cf958ee187b6031f",
+  "args": [
+   "--mount-path",
+   "onchain",
+   "--library-name",
+   "blockmine_program"
+  ],
+  "expect": "4a5131ab66fad24856d871b41348ba3e01bdbd1423c937fdb96114970a3e41cc",
+  "clue": "linux",
+  "agave_tag": "v1.18.17",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "mintwGiwfvL3uVNi9aKxKu1Y5LQbDuwdvpfis4fyE7X",
+  "repo": "https://github.com/zenx-labs/godl-mint",
+  "commit": "14bee762344023db9570a32be0e533ea7e771675",
+  "args": [
+   "--library-name",
+   "godl_mint"
+  ],
+  "expect": "43062643bfa2ade345f3cdf5bdbf5724dafc0b182a8857991550bacdadc76be2",
+  "clue": "linux",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938267245"
+ },
+ {
+  "program": "8JbCYE7Zobe45cbbHZYKF87bbJQ54oCowuAbB9QzSUxh",
+  "repo": "https://gitlab.com/sorare/solana-public-programs-bank/",
+  "commit": "a8c6b73a008439a80d622087dbad994f1978467f",
+  "args": [
+   "--library-name",
+   "bank"
+  ],
+  "expect": "3d13b93981756767cedb3c69ed5b783d001ee9bd92bf420de6523f7638a148e5",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "45NNnmsshdzzaZeQ8o1AAQTsmxhSX5FRzjVbMS2MFBMx",
+  "repo": "https://github.com/Futurity-DeFi/smart-contract-solana",
+  "commit": "eda5dd0eda3f40e72df4ba4da3a4edae362a116e",
+  "args": [
+   "--mount-path",
+   "program",
+   "--library-name",
+   "futurity"
+  ],
+  "expect": "0dec7a31994361ad9e468b9d76a42fb25e4ff0229ed150f4cdd3bd170c79a005",
+  "clue": "unknown",
+  "agave_tag": "v2.1.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "SAURGZTwnVRzp85TcuKiENjZxF4x7VnSvPGCzW8MsWv",
+  "repo": "https://github.com/thesaurailabs/Solana-On-Chain-Smart-Contracts",
+  "commit": "faaad1860468a18f0ace076ffcdd244c35914734",
+  "args": [
+   "--library-name",
+   "vesting"
+  ],
+  "expect": "e8abf675d6234af1ab4c5f2aabad2d8dddc7bed54720a8b52b1e891c895b1fa2",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "execXUrAsMnqMmTHj5m7N1YQgsDz3cwGLYCYyuDRciV",
+  "repo": "https://github.com/wormholelabs-xyz/example-messaging-executor",
+  "commit": "5428c3bc37097023ef68eddc33b11fe0d69fdd58",
+  "args": [
+   "--mount-path",
+   "svm",
+   "--library-name",
+   "executor"
+  ],
+  "expect": "0788e80978c0b8f6e54bc92db9eb8485a96be6d7ab4807e2328fbdef717a804a",
+  "clue": "linux",
+  "agave_tag": "v1.18.17",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "97V7JsExNC6yFWu5KjK1FLfVkNVvtMpAFL5QkLWKEGxY",
+  "repo": "https://github.com/provenance-io/hastra-sol-vault",
+  "commit": "121e4cc600b976a97faa018359e00bda48113ec2",
+  "args": [
+   "--library-name",
+   "vault_stake",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.47"
+  ],
+  "expect": "340293e0a7fdf9c34a73814eb7560a1777faa234a4bce8fc3d240ad030f85504",
+  "how": "B v1.47",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938321977"
+ },
+ {
+  "program": "FUjkkUVKa9Pofs5mBdiYQe2cBVwzrhX8SunAZhGXRkog",
+  "repo": "https://github.com/upsideos/upsideos-solana-rwa",
+  "commit": "6f34d5b",
+  "args": [
+   "--library-name",
+   "dividends"
+  ],
+  "expect": "b792ec0c9761cac498e868ee27ecee92a826511c73626c229cfc227efea6aa0e",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "FWEYpBAf9WsemQiNbAewhyESfR38GBBHLrCaU3MpEKWv",
+  "repo": "https://github.com/solana-developers/verified-program",
+  "commit": "5b82b86f02afbde330dff3e1847bed2d42069f4e",
+  "args": [
+   "--mount-path",
+   "waffle",
+   "--library-name",
+   "waffle"
+  ],
+  "expect": "2797934f6d3fe3083d5a2d2acc9bf308528825fd7d7a83e71a8fd284437e0392",
+  "clue": "unknown",
+  "agave_tag": "v2.1.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "ZKGMUfxiRCXFPnqz9zgqAnuqJy15jk7fKbR4o6FuEQM",
+  "repo": "https://github.com/HannaPrints/equium",
+  "commit": "5a16084bd341269de526bf25a3f5fa1910672c86",
+  "args": [
+   "--library-name",
+   "equium",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.14"
+  ],
+  "expect": "f942e91234b868cc433d4c1392851b11024fb45d933a8c0436af1f2544fbde90",
+  "clue": "linux",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "12UJoD4VRHneWXoy1j4k3KTACP8ZYX55sS4sbwzuk8KF",
+  "repo": "https://github.com/ZaiXBT/zai-oft",
+  "commit": "12370cf6d914cbc95ecfcaaa8114ee6bd5dc445c",
+  "args": [
+   "--library-name",
+   "oft"
+  ],
+  "expect": "074d76c19ecfe9ac05e3aa148c68fa9e8945e9692dea031372bcc51879f79b9e",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "DawnxS4Adzh591GmqiDNfrSZBS4ENdQ9VDRStRJJ8qt7",
+  "repo": "https://github.com/DAWN-Foundation/dawn",
+  "commit": "752c885dc6ea41dce46eec1343380ff6806f2502",
+  "args": [
+   "--library-name",
+   "dawn",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:2.1.21",
+   "--cargo-build-sbf-args=--tools-version v1.47",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "00a10a10d55056c7c3b4325ea482ce68056abb147cf54c0a7daa793e826de04f",
+  "clue": "linux",
+  "how": "A v1.47",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938267245"
+ },
+ {
+  "program": "Eco5LYyiX9y8wVcjJo9Y76vc2iDZ27pMaMrinpDNJNzS",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "4fba2d395f795cb046a0c55792fc54f4f6a4fda4",
+  "args": [
+   "--library-name",
+   "aggregator_prover",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:0b4e3716fad9ca4b4aac3e3f977f43aad93a18c22296c0c0f44fc22e644bdd68",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "4a29b67543fb1ee8adfee37dbb93b0ca11e7866f9767c90f0d1732ab01d686e8",
+  "clue": "linux",
+  "agave_tag": "v4.0.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "9fhQBbumKEFuXtMBDw8AaQyAjCorLGJQiS3skWZdQyQD",
+  "repo": "https://github.com/Privacy-Cash/privacy-cash",
+  "commit": "06ce337de4c62b8f559c3beb544d9ba383376fca",
+  "args": [
+   "--mount-path",
+   "anchor",
+   "--library-name",
+   "zkcash",
+   "--base-image",
+   "solanafoundation/anchor:v0.31.0",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:1.16.999"
+  ],
+  "expect": "4f0a26e6d5a24cb19527d7127971ac6241fd9fdacdfa5e106c4b9d153f5989bd",
+  "clue": "linux",
+  "how": "version 1.16",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825747751"
+ },
+ {
+  "program": "2bag6xpshpvPe7SJ9nSDLHpxqhEAoHPGpEkjNSv7gxoF",
+  "repo": "https://github.com/catalogfi/solana-native-swaps",
+  "commit": "main",
+  "args": [
+   "--library-name",
+   "solana_native_swaps"
+  ],
+  "expect": "34daad717932c34e50d61c8a9228b5aff4edf6fc4666ba77bf3ddfada10921a2",
+  "clue": "linux",
+  "agave_tag": "v2.2.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "CtLkuFVitoXHTa86Hfp8KmfSDfqJaMYFWr6EGmQVsKb7",
+  "repo": "https://github.com/BordrlessDex/bordrless-programs",
+  "commit": "be0f9feb5503d246f3d71d7d641cc325c8ec2e08",
+  "args": [
+   "--library-name",
+   "bordrless_bridge",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.3.0",
+   "--arch",
+   "v3"
+  ],
+  "expect": "7bb0f9447d5c55f89043408b96074ed782bf502b96bdfc535eb95a12e6c7371f",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo",
+  "repo": "https://github.com/paxosglobal/solana-programs",
+  "commit": "c570652b2952b7edd0d9faa5fc9b6e7b980044cb",
+  "args": [
+   "--library-name",
+   "minter_controller"
+  ],
+  "expect": "2456096b88ea8268ef80bd5e393e5119a4d91ff9ddefb1ffbeaf47b34b7d3e93",
+  "clue": "linux",
+  "agave_tag": "v1.18.18",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "Abe5vAe5X5FRuSvGcrxDcjz18tb6r3CHwgLopNWDSaDQ",
+  "repo": "https://git.solmsg.xyz/solmsg/solmsg.git",
+  "commit": "24b793a4294eaa6ec8df20aab6a20536e7b80677",
+  "args": [
+   "--workspace-path",
+   "program",
+   "--library-name",
+   "solmsg_program",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:588d0c6f45c2faa4456c7b8279897d8af8c6cd17e9613bb8ddf622a820039eb2",
+   "--arch",
+   "v0",
+   "--cargo-build-sbf-args=\"--features mainnet\""
+  ],
+  "expect": "587a10f7d850947a31436d33b315653cc536164d9cf6928101341a2d081ef73d",
+  "clue": "unknown",
+  "agave_tag": "v4.0.3",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "6n3w1UK1B8TgJCpqpaukVokSc52o4g8MunmM8dnMTFDV",
+  "repo": "https://github.com/Michael-0067/justcoinlab-jcv1",
+  "commit": "2d496d5389bb8b428c3ba140db3623e8545659a6",
+  "args": [
+   "--mount-path",
+   "program",
+   "--library-name",
+   "jcv1"
+  ],
+  "expect": "7d4236b9e766e1acbd7c2b4953fb6842a72c331d3987c4f15bbbd3b1f512e565",
+  "clue": "linux",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825753948"
+ },
+ {
+  "program": "BbMWGQMAp4otzQLps5dkwHrCzaykdTCdBMqwomhBBwZV",
+  "repo": "https://github.com/Vermont-Secure-Computing/openbazaar.git",
+  "commit": "644a583bd3cf79eee322306fc6147a3adddb7649",
+  "args": [
+   "--mount-path",
+   "contract/program",
+   "--library-name",
+   "solzaar",
+   "--base-image",
+   "solanafoundation/anchor:v0.32.1",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:1.16.999"
+  ],
+  "expect": "74ca69dc59b1d7152e8ca567914c8a7c1b1ba9d376f54996d5dae7f0a1b0ddd1",
+  "clue": "linux",
+  "how": "version 1.16",
+  "agave_tag": "v2.3.13",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825747751"
+ },
+ {
+  "program": "GGMoxtodCLEvPB3HuDJcS3kcS6JVpmfBQEHYfoUPe7kR",
+  "repo": "https://github.com/stablenaira/core",
+  "commit": "c434b8d402c5cdf3bb8179c7998ca64334debad4",
+  "args": [
+   "--mount-path",
+   "solana",
+   "--library-name",
+   "validator_registry",
+   "--base-image",
+   "ghcr.io/stablenaira/solana-verifiable-build:3.1.14-v1.52",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.14",
+   "--cargo-build-sbf-args=--tools-version v1.52"
+  ],
+  "expect": "1d4f0ceb514dad6dcc4df72dfc5085e771c4da5a0d1a8b109f5068db4ec627f2",
+  "how": "B v1.52",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938276428"
+ },
+ {
+  "program": "gram5fpWcCWgE65u3DGKncvnxKqFPdbeRZqQg9joE8L",
+  "repo": "https://github.com/regolith-labs/grams",
+  "commit": "cd001acfd504167fb52023a2810486c8772baa9f",
+  "args": [
+   "--library-name",
+   "grams"
+  ],
+  "expect": "fc6b7811f063134e0464afacced2a349a95dbcae978e39fea844c59c0c318078",
+  "clue": "linux",
+  "agave_tag": "v2.1.15",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "cmtDvXumGCrqC1Age74AVPhSRVXJMd8PJS91L8KbNCK",
+  "repo": "https://github.com/solana-labs/solana-program-library",
+  "commit": "404466d0157b3979b2963fe401dc304be778a91a",
+  "args": [
+   "--library-name",
+   "spl_account_compression"
+  ],
+  "expect": "eb33bd677303ebf636141c457caa24bc3128156bf7cf9d239502efa0e136b0ab",
+  "clue": "linux",
+  "agave_tag": "v2.0.3",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "E2KAtVvm2N5otMYLwXXGySP9ZGEf7aRy4BDarajw3eJa",
+  "repo": "https://github.com/AnAllergyToAnalogy/house-flip",
+  "commit": "392acc114cbdaa32926d2e6a55589a65cca6ddbc",
+  "args": [
+   "--library-name",
+   "house_flip"
+  ],
+  "expect": "72aa480b65558f7ab9d7af8bf41d8270fc77f64d525f76f8e7102cf1762a0ffa",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "Fk1RpqsfeWt8KnFCTW9NQVdVxYvxuqjGn6iPB9wrmM8h",
+  "repo": "https://github.com/across-protocol/contracts",
+  "commit": "83558702cafdef1325ea93ab29d5041cdd7c374a",
+  "args": [
+   "--library-name",
+   "multicall_handler"
+  ],
+  "expect": "6ef015a3ac8a90ec2feb0498e58d6eae9458b624ed581045fb4f60e7e4447d56",
+  "clue": "linux",
+  "agave_tag": "v2.1.21",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38825765626"
+ },
+ {
+  "program": "govYkyQ3ePtGULAtY6V75qjWE8UH4vCUVQ1W4HdCAZU",
+  "repo": "https://github.com/solana-foundation/solana-governance",
+  "commit": "b6e1af190861da7c00e84ce4a8b57f42f3d2bb0e",
+  "args": [
+   "--library-name",
+   "svmgov_program",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.1.2",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.1.2",
+   "--cargo-build-sbf-args=--tools-version v1.54"
+  ],
+  "expect": "d7fa62037aea678280adadddf19e5468f95e088582ebbfc4e121bf629b0af841",
+  "how": "B v1.54",
+  "agave_tag": "v4.1.2",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38938286619"
+ },
+ {
+  "program": "SEAMoEpc4YkQM8cajQnWT85NMx3AajQW5dPNJKkoDfM",
+  "repo": "https://github.com/seam-protocol/seam-protocol",
+  "commit": "d7bfbc98e520ab1945269b1bb8f90d5e8eec92e0",
+  "args": [
+   "--mount-path",
+   "program",
+   "--library-name",
+   "seam"
+  ],
+  "expect": "948ab2390dedf18bde997c675792ce3deab913617b4318c1a45fee75f280410a",
+  "clue": "unknown",
+  "agave_tag": "v3.0.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "CCtxb36kEPtkznyzZ2khxBsoUjiesYMT7gcXWewuGYms",
+  "repo": "https://github.com/oddish-gg/powertoken",
+  "commit": "934da5eb0d51c6d406caec3281e7bb11788dcbcc",
+  "args": [
+   "--library-name",
+   "pool_game"
+  ],
+  "expect": "25e6d1f5d7ce6c075dc119e9744592181d1f267e12e4166456f6ebe8329c4a3c",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "EQ6wkaMZe7N43D75WKw2dMFMiR1771116qGtvYKsoD7x",
+  "repo": "https://github.com/ripstr-dev/ripstr-programs",
+  "commit": "e0ad03a7e765d57b8c54494b1ef0c47c7a766d79",
+  "args": [
+   "--library-name",
+   "ripstr_pool",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.10"
+  ],
+  "expect": "e80a62cf6abc98828a717e3ec26ad4177a30eda5769eee57e3f8d3c4272c94dc",
+  "clue": "linux",
+  "agave_tag": "v3.1.10",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760233334"
+ },
+ {
+  "program": "32Jr4JnXWvqq9GqPQynkooHsszaucUUvZfNLh2hdX2L5",
+  "repo": "https://github.com/timbagame/contracts",
+  "commit": "bb81f1983473a0bf580f711386ec361519e1813c",
+  "args": [
+   "--library-name",
+   "timba",
+   "--base-image",
+   "quay.io/ottersec/anchor@sha256:0498f874d000db8fe9a4163e14c5584c82b4bf7a9aa7655b4c571e8fa67c99a0"
+  ],
+  "expect": "1838755d8b33a513cba2f94e3bf6650a1ac8da3fba681ead321dc50398edbe70",
+  "clue": "linux",
+  "agave_tag": "v3.1.10",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "TGLDv9L2xHKHRi2yQJSKt5QCKpH6fZrAz4kJ4wydPhR",
+  "repo": "https://github.com/plungarini/toggld-program",
+  "commit": "cfd9212c28f7cf02f7a77267f95def9f3ce9770e",
+  "args": [
+   "--library-name",
+   "toggld",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.11"
+  ],
+  "expect": "4e173a2193ee3f35440699efb6888cbb5dab5fabd3ff6a74556735bb261945e1",
+  "clue": "linux",
+  "agave_tag": "v3.1.11",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "6SD3tHMpVk9j9GHRHLifmEPe16YKzeAPsd77Xi2yCExz",
+  "repo": "https://github.com/Keyring-Network/keyring-smart-contracts-solana",
+  "commit": "04d4cad018e0f051fb78b7e1dbb0eb6c6bb9739b",
+  "args": [
+   "--library-name",
+   "keyring_network"
+  ],
+  "expect": "a8a7302af3ab07b172bc19dbf8f27422cc5942d4999552c1dc4510eb5125bdb3",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "8CVKFptWa13Z43e82tYufueoWH7tqJfsNQXB33g1WeVw",
+  "repo": "https://github.com/spiko-tech/solana-contracts",
+  "commit": "afdab14fb1a59bf3abe2f263870023349a560e2e",
+  "args": [
+   "--library-name",
+   "minter"
+  ],
+  "expect": "0aff1fc23cc42369aacdcaf797d2579c691019c3170115b91116c3394f70a68d",
+  "clue": "linux",
+  "agave_tag": "v3.1.10",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "12qG65pCn4RdtNbG6MyqS5yFjQo5qvabMAj2jLtbZN14",
+  "repo": "https://github.com/Metafide/mf-solana-gateway-deposit",
+  "commit": "215c57970a3d2e0d58bfb9992b4306c4d0af5127",
+  "args": [
+   "--library-name",
+   "deposit_gateway"
+  ],
+  "expect": "6e5b3de493cfd6f99e41be41a9ec2276ead17c1e2ccd3b3d424979f7758048e9",
+  "clue": "linux",
+  "agave_tag": "v2.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "CMACYFENjoBMHzapRXyo1JZkVS6EtaDDzkjMrmQLvr4J",
+  "repo": "https://github.com/metaplex-foundation/mpl-core-candy-machine.git",
+  "commit": "ea3620b7436004f62e1e7bc3d69147f4feef2ae0",
+  "args": [
+   "--mount-path",
+   ".",
+   "--library-name",
+   "mpl_core_candy_machine_core",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:d72ae60cb3890bcf444ab9f626e6db380235a2c0ef1e8aee1bc530fe3633c4be",
+   "--",
+   "--package",
+   "mpl-core-candy-machine-core"
+  ],
+  "expect": "b950cc5618275fff4f615c943086e72bc1e91592d350bf779589c993539a6c36",
+  "clue": "linux",
+  "agave_tag": "v1.18.21",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "SCALEwAvEK5gtkdHiFzXfPgtk2YwJxPDzaV3aDmR7tA",
+  "repo": "https://github.com/scalecrx/programs.git",
+  "commit": "e564cf5f55120c9b230ebdc777a936e1d1fefce5",
+  "args": [
+   "--library-name",
+   "scale_amm"
+  ],
+  "expect": "b003cc5ba69291b4b83b84e363c371a125549978bea7bad8bd2547eb900cbac7",
+  "clue": "linux",
+  "agave_tag": "v1.18.26",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760212610"
+ },
+ {
+  "program": "7g1WNYsZDPJK46dUrMg5cZVoTGSC9UF6YLto5t8W5RfP",
+  "repo": "https://github.com/RLProtocol/rotor-program",
+  "commit": "12fd57dad0bf4e9dfd3c9bbdc6de9e8bd1e142ca",
+  "args": [
+   "--library-name",
+   "qvault",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.3.0"
+  ],
+  "expect": "d582268d0840a8f5c01066f266ecd7c59a694e95e2e0286324cb84d09bc37112",
+  "clue": "unknown",
+  "agave_tag": "v4.3.0",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "tickUcsEQegChaAuo9VYQQztB4ZGApY6ZT4FkULWY6N",
+  "repo": "https://github.com/firedancer-io/market-tick",
+  "commit": "af3ea0adc3501f8145cbc8f4b2ae75f91ad24f01",
+  "args": [
+   "--library-name",
+   "market_tick"
+  ],
+  "expect": "c5cd829c984cf60fe5aaddc196a0252458cbd29ca30df2f4282dcea50337c6e2",
+  "clue": "linux",
+  "agave_tag": "v3.1.12",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "3eZMk1HzqcbgBPjjyz9Hkd2QPxLDXCiVBx2syKUYT9oC",
+  "repo": "https://github.com/wyostable/frontier-stable-token",
+  "commit": "8a9d7e3c6a07d5f0018fb69c66750cad2bb6b1e9",
+  "args": [
+   "--library-name",
+   "oft",
+   "--",
+   "--config",
+   "env.OFT_ID='3eZMk1HzqcbgBPjjyz9Hkd2QPxLDXCiVBx2syKUYT9oC'"
+  ],
+  "expect": "24ee41e21ec6a1bb9e35ab30932aebb8e39f502c1f233650f3fa11ac9d7f732e",
+  "clue": "linux",
+  "agave_tag": "v2.2.20",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "EcoHjwFYKtiHp5ZuFQBc87GDikm9Lc5EYapKywjNAQQF",
+  "repo": "https://github.com/eco/eco-routes-svm",
+  "commit": "a866b19adf8a07ae492f7cb8c7b999cef2f4a2b0",
+  "args": [
+   "--library-name",
+   "hyper_prover",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:4.1.1",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "a7b85da74b9ee005f290af00d7854a0bf90889975fc7c3103b6dab183de32a07",
+  "clue": "linux",
+  "agave_tag": "v4.1.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "91ahrFntCbnRAcJhsSQGd4j2QNdiUZTbESA6cJYKeovn",
+  "repo": "https://github.com/BetonDev/bsh",
+  "commit": "5425a2270c5a4a83bdd0e007b9b2362eca52ab8c",
+  "args": [
+   "--mount-path",
+   "anchor",
+   "--workspace-path",
+   "anchor",
+   "--library-name",
+   "bsh",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build@sha256:f6b78c98ddb1774af9cf1b5ca00ccff4dac002eded106b4d44560c2c6be4188d",
+   "--",
+   "--features",
+   "mainnet"
+  ],
+  "expect": "7065eb24ae8baff5196bd6d64795d9ffb8b1522c83571097a11bd09e81e47aac",
+  "clue": "linux",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "Cvm5BGQBVQ8WKGEtU4VQKHNjs4JyeBUph3jctFPDveW8",
+  "repo": "https://github.com/d3labs-io/hyperlane-monorepo",
+  "commit": "a22379622297ad8baba7a6305442d079e8cd9fda",
+  "args": [
+   "--mount-path",
+   "rust/sealevel",
+   "--library-name",
+   "hyperlane_sealevel_mailbox",
+   "--base-image",
+   "solanafoundation/solana-verifiable-build:3.1.14"
+  ],
+  "expect": "f72a24916c8804c835441db60615930233ab00a425d0c1fc6a51a465a28bdc43",
+  "clue": "linux",
+  "agave_tag": "v3.1.14",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "9zWqf5jhauvxMc9RETXD9xbaMBrJpzPzGB6PR34Ksq6Z",
+  "repo": "https://github.com/LayerZero-Labs/devtools",
+  "commit": "6c87e0d9e463539ef7215a31838a7007f25fef15",
+  "args": [
+   "--mount-path",
+   "examples/oft-solana",
+   "--library-name",
+   "oft",
+   "--",
+   "--config",
+   "env.OFT_ID='9zWqf5jhauvxMc9RETXD9xbaMBrJpzPzGB6PR34Ksq6Z'"
+  ],
+  "expect": "dcffc5fb5dfc109b6b02e620eac99b94b5475f06bc0b01572a3879f0c29db0cf",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ },
+ {
+  "program": "21tHgbgC8Q6hoXyHx5pp3Gtp97B3HxrS2yH832ryeNSw",
+  "repo": "https://github.com/libertai/libertai-inference",
+  "commit": "460e97e3e7425c387e1692634a8bfb690399064f",
+  "args": [
+   "--mount-path",
+   "contracts/solana",
+   "--library-name",
+   "libertai_payment_processor"
+  ],
+  "expect": "e702443b3e6ca7aad2f9c648740b36bb4e86711de9e84b73171370d755af117f",
+  "clue": "linux",
+  "agave_tag": "v2.2.1",
+  "agave_repo": "anza-xyz/agave",
+  "linux_run": "39141523541"
+ },
+ {
+  "program": "sp1V4h2gWorkGhVcazBc22Hfo2f5sd7jcjT4EDPrWFF",
+  "repo": "https://github.com/igneous-labs/S/",
+  "commit": "658f728dd476ca5f99ba11810e8ad8621caca70b",
+  "args": [
+   "--library-name",
+   "spl_calculator"
+  ],
+  "expect": "5acac02e196d9c6130bdd0e8b3b063e9beba22765c02b748b83b648b5ab99c7f",
+  "clue": "linux",
+  "agave_tag": "v1.17.6",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38760223288"
+ },
+ {
+  "program": "SKYGRikJcGSa3jC5HDyzDrVsmkCk3e5SqAurycny8PW",
+  "repo": "https://github.com/sky-ecosystem/sky-oapp-oft",
+  "commit": "8d7309d60caa1194cd8be67e26f3b8a669cc096a",
+  "args": [
+   "--library-name",
+   "governance",
+   "--",
+   "--config",
+   "env.GOVERNANCE_ID='SKYGRikJcGSa3jC5HDyzDrVsmkCk3e5SqAurycny8PW'"
+  ],
+  "expect": "0f6043f2ecbc8b5cc4000ef24f16efc8abbb746013e689548682cff6bc0f7f71",
+  "clue": "linux",
+  "agave_tag": "v1.17.31",
+  "agave_repo": "solana-labs/solana",
+  "linux_run": "38772182948"
+ }
+]
